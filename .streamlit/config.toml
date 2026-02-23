@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#4ade80"
+backgroundColor = "#0a0f0a"
+secondaryBackgroundColor = "#111811"
+textColor = "#e8f5e8"
+font = "sans serif"
+
+# Borders / radius (supported on recent Streamlit versions)
+borderColor = "#2a3a2a"
+baseRadius = "10px"
